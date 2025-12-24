@@ -1,0 +1,337 @@
+
+      
+      .allsections
+      {
+        display: flex;
+        
+      }
+      .leftsection
+      {
+        
+        width: 400px;
+        display: flex;
+        flex-direction: column;
+        position: sticky;
+        top: 0;
+        height: 100vh;
+        border-right: 0.1px;
+        border-right: solid;
+        border-color: rgba(0, 0, 0, 0.4);
+        
+      }
+
+      .middlesection
+      {
+        border-right: 0.1px;
+        border-right: solid;
+        border-color: rgba(0, 0, 0, 0.4);
+        flex: 1.1;
+      }
+
+      .rightsection
+      {
+        
+        flex: 1;
+        height: 100vh;
+        position: sticky;
+        top: 0;
+      }
+      .logo
+      {
+        width: 29px;
+        padding-right: 14px;
+        margin-top: 0;
+      }
+      
+      .logonp
+      {
+        display: flex;
+        align-items: center;
+        padding-left: 150px;
+        margin-top: 0;
+        margin-bottom: 0;
+        
+      }
+      .p
+      {
+        font-size: 20px ;
+        margin-top: 6px;
+
+      }
+      .xlogo
+      {
+        width: 34px;
+        padding-left: 150px;
+        padding-top: 7px;
+        padding-bottom: 5px;}
+      
+      .wholeuser
+      {
+        display: flex;
+        margin-left: 150px;
+        align-items: center;
+      }
+      .profileimg
+      {
+        height: 40px;
+        margin-top: 20px;
+        margin-right: 10px;
+        border-radius: 20px;
+      }
+      .username
+      {
+        line-height: 5px;
+        margin-top: 15px;
+      }
+      .profileup
+      {
+        font-size: 15px;
+        font-weight: 700;
+      }
+      .profiledown
+      {
+        color: rgb(81, 80, 80);
+      }
+
+      .post
+      {
+        background-color: black;
+        color: white;
+        width: 220px;
+        margin-left: 140px;
+        padding-top: 15px;
+        padding-bottom: 15px;
+        font-size: 16px;
+        border-radius: 30px;
+        cursor: pointer;
+        border: none;
+      }  
+
+   
+    .middleheader
+    {
+      display: flex;
+      justify-content: space-around;
+      border-bottom: 1px;
+      border-bottom: solid;
+      border-color: rgba(0, 0, 0, 0.4);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background-color: white;
+    }
+    .pmiddleheader
+    {
+      font-size: 15px;
+      font-weight: 700;
+    }
+    .tweetabout
+    {
+      display: flex;
+      align-items: center;
+    }
+    .middleprofilepic
+    {
+      height: 42px;
+      border-radius: 21px;
+      margin-left: 10px;
+      margin-top: 10px;
+      margin-right: 10px;
+    }
+    .whatsap
+    {
+      font-size: 20px;
+      color: rgb(54, 53, 53);
+    }
+    .tweetabouticons
+    {
+      width: 23px;
+      padding-right: 13px;
+    }
+    .middleiconbunch
+    {
+      display: flex;
+      margin-left: 60px;
+      margin-top: 15px;
+      margin-bottom: 7px;
+      
+    }
+    .middlepost
+    {
+      margin-left: 200px;
+      background-color: rgb(77, 75, 75);
+      color: white;
+      padding-left: 16px;
+      padding-right: 16px;
+      padding-top: 9px;
+      padding-bottom: 9px;
+      font-size: 15px;
+      border-radius: 20px;
+      border: none;
+    }
+    .middleheader2
+    {
+      border-bottom: 1px;
+      border-bottom: solid;
+      border-color: rgba(0, 0, 0, 0.4);
+    }
+    .authordp
+    {
+     height: 40px;
+     border-radius: 20px; 
+     margin-top: 10px;
+     margin-right: 7px;
+    }
+    .author
+    {
+      font-size: 15px;
+      font-weight: 700;
+    }
+    .authoralias
+    {
+      font-size: 15px;
+      font-weight: 400;
+      color: gray;
+    }
+    .tweetcontent
+    {
+      font-size: 15px;
+      line-height: 20px;
+    }
+    .hashtagp
+    {
+      color: rgb(29, 155, 240);
+      cursor: pointer;
+    }
+    .mainpic
+    {
+      height: 418px;
+      border-radius: 20px;
+      margin-bottom: 8px;
+    }
+    .likeshares
+    {
+      width: 21px;
+
+    }
+    .likesharenumbers
+    {
+      display: flex;
+      justify-content: space-evenly;
+      margin-left: -25px;
+    }
+    .mainpart
+    {
+      display: flex;
+      align-items: flex-start;
+      border-bottom: 1px;
+      border-bottom: solid;
+      border-color: rgba(0, 0, 0, 0.4);
+      padding-bottom: 10px;
+    }
+    
+      .searchbar
+      {
+        width: 336px;
+        font-size: 16px;
+        margin-left: 13px;
+        margin-top: 2px;
+        padding-left: 5px;
+        height: 40px;
+        border-radius: 18px;
+       
+      }
+
+      .subscribecontainer
+      {
+        border: 1px, solid;
+        width: 318px;
+         margin-left: 30px;
+         margin-top: 17px;
+         border-radius: 17px; 
+        padding-left: 15px;
+        padding-bottom: 12px;
+        
+      }
+      .subscribe
+      {
+        font-size: 20px;
+        font-weight: 700;
+        margin-bottom: 0;
+        
+      }
+      .subscribecontent
+      {
+        margin-top: 6px;
+      }
+      .subscribebutton
+      {
+        background-color: rgb(29, 155, 240);
+        color: white;
+        font-size: 15px;
+        font-weight: 700;
+        border: none;
+        padding-left: 16px;
+        padding-right: 16px;
+        padding-top: 9px;
+        padding-bottom: 9px;
+        border-radius: 20px;
+        cursor: pointer;
+      }
+      .spiderman
+      {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+      }
+      .narutocontainer
+      {
+        border: 1px, solid;
+        width: 318px;
+         margin-left: 30px;
+         margin-top: 17px;
+         border-radius: 17px; 
+        padding-left: 15px;
+        padding-bottom: 12px;
+      }
+      .wtf
+      {
+        font-size: 20px;
+        font-weight: 800;
+      }
+      .spidermanp
+      {
+        font-size: 15px;
+        font-weight: 700;
+        margin-bottom: 0;
+      }
+      .spidermanpalias
+      {
+        color: gray;
+        margin-top: 1px;
+      }
+      .follow
+      {
+       display: flex;
+       justify-content: end;
+       margin-right: 15px; 
+       background-color: black; 
+       color: white;
+        font-size: 15px;
+        font-weight: 700;
+        border: none;
+        padding-left: 16px;
+        padding-right: 16px;
+        padding-top: 9px;
+        padding-bottom: 9px;
+        border-radius: 20px;
+        cursor: pointer;      
+      }
+      .spiderinfo
+      {
+        display: flex;
+        justify-content: left;
+      }
+
+    
